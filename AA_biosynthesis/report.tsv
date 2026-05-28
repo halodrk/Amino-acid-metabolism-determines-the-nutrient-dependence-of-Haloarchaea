@@ -1,0 +1,49 @@
+Amino_Acid	Module_ID	Module_Name	Status	Steps_Present	Steps_Total	Completeness_%	Found_KOs	Missing_KOs
+Alanine	custom_Ala	Alanine biosynthesis (transamination & dehydrogenase)	complete	1	1	100.0	K19244	
+Arginine	M00845	Arginine biosynthesis, acetylcitrulline pathway	incomplete	2	7	28.6	K01755,K01940	K00145,K00821,K01438,K09065,K22478
+Arginine	custom_Arg_LysW	Arginine biosynthesis (LysW-mediated Ornithine => Arginine)	incomplete	3	9	33.3	K00611,K01755,K01940	K05826,K05828,K05829,K05830,K05831,K19412
+Asparagine	custom_Asn	Asparagine biosynthesis	complete	1	1	100.0	K01953	
+Aspartate	custom_Asp	Aspartate biosynthesis (transamination)	complete	1	1	100.0	K00812	
+Cysteine	M00021	Cysteine biosynthesis, serine pathway	complete	2	2	100.0	K00640,K01738	
+Cysteine	M00338	Cysteine biosynthesis, homocysteine pathway	incomplete	1	2	50.0	K01758	K01697
+Cysteine	M00609	Cysteine biosynthesis, methionine pathway	incomplete	1	6	16.7	K00789	K01243,K07173,K17216,K17217,K17462
+Glutamate	custom_Glu_denovo	Glutamate de novo biosynthesis (GDH/GOGAT assimilation)	complete	1	1	100.0	K00261	
+Glutamate	custom_Glu_transamination	Glutamate exchange (transamination)	complete	1	1	100.0	K00812	
+Glutamine	custom_Gln	Glutamine biosynthesis	complete	1	1	100.0	K01915	
+Glycine	M00621	Glycine synthase / cleavage system	complete	3	3	100.0	K00282,K00283,K00382,K00605	
+Glycine	custom_Gly_ser_shmt	Glycine biosynthesis from Serine (SHMT)	complete	1	1	100.0	K00600	
+Glycine	custom_Gly_thr_degrad	Glycine biosynthesis (Threonine degradation pathway)	incomplete	0	2	0.0		K00060,K00639
+Glycine	custom_Gly_thr_aldolase	Glycine biosynthesis (Threonine via aldolase)	complete	1	1	100.0	K01620	
+Glycine	custom_Gly_glyoxylate	Glycine biosynthesis (From glyoxylate transamination)	incomplete	0	1	0.0		K00830
+Glycine	custom_Gly_sarcosine_deh	Glycine biosynthesis (From sarcosine via dehydrogenase)	incomplete	0	1	0.0		K00314
+Glycine	custom_Gly_sarcosine_ox	Glycine biosynthesis (From sarcosine via multi-subunit oxidase)	incomplete	0	1	0.0		K00301
+Histidine	custom_His_K01693	Histidine biosynthesis via K01693 (PRPP => histidine)	incomplete	8	9	88.9	K00013,K00765,K00817,K01496,K01523,K01693,K01814,K02500,K02501	K04486
+Histidine	custom_His_K01089	Histidine biosynthesis via K01089 bifunctional (PRPP => histidine)	incomplete	7	8	87.5	K00013,K00765,K00817,K01496,K01523,K01814,K02500,K02501	K01089
+Isoleucine	M00570	Isoleucine biosynthesis, threonine pathway	incomplete	2	5	40.0	K00826,K01754	K00053,K01652,K01687
+Isoleucine	M00535	Isoleucine biosynthesis, pyruvate pathway	incomplete	0	3	0.0		K00052,K01703,K01704,K09011
+Leucine	M00432	Leucine biosynthesis	incomplete	0	3	0.0		K00052,K01649,K01702
+Lysine	M00016	Lysine biosynthesis, succinyl-DAP pathway	incomplete	3	9	33.3	K00133,K00928,K01714	K00215,K00674,K00821,K01439,K01586,K01778
+Lysine	M00525	Lysine biosynthesis, acetyl-DAP pathway	incomplete	3	9	33.3	K00133,K00928,K01714	K00215,K00841,K01586,K01778,K05822,K05823
+Lysine	M00526	Lysine biosynthesis, DAP dehydrogenase pathway	incomplete	3	6	50.0	K00133,K00928,K01714	K00215,K01586,K03340
+Lysine	M00527	Lysine biosynthesis, DAP aminotransferase pathway	incomplete	3	7	42.9	K00133,K00928,K01714	K00215,K01586,K01778,K10206
+Lysine	M00030	Lysine biosynthesis, AAA pathway	incomplete	0	8	0.0		K00143,K00290,K00293,K00838,K01655,K01705,K05824,K17450
+Lysine	M00031	Lysine biosynthesis, mediated by LysW, 2-aminoadipate => lysine	incomplete	0	6	0.0		K05826,K05827,K05828,K05829,K05830,K05831
+Lysine	M00433	Lysine biosynthesis, 2-oxoglutarate pathway	incomplete	0	4	0.0		K01655,K01705,K05824,K17450
+Lysine	custom_Lys_LysW_strict	Lysine biosynthesis (LysW-mediated)	incomplete	0	11	0.0		K00838,K01655,K01705,K05824,K05826,K05827,K05828,K05829,K05830,K05831,K17450
+Methionine	M00017	Methionine biosynthesis	incomplete	5	7	71.4	K00003,K00133,K00549,K00641,K00928	K01739,K01760
+Methionine	custom_Met_alt	Methionine biosynthesis (alternative)	complete	3	3	100.0	K00549,K00641,K01740	
+Phenylalanine	M00024	Phenylalanine biosynthesis, phenylpyruvate pathway	incomplete	2	3	66.7	K04093,K04518	K00832
+Phenylalanine	M00910	Phenylalanine biosynthesis, arogenate pathway	incomplete	0	3	0.0		K01850,K05359,K15849
+Phenylalanine	custom_M00024	Phenylalanine biosynthesis, phenylpyruvate pathway	complete	3	3	100.0	K00812,K04093,K04518	
+Proline	M00015	Proline biosynthesis, glutamate => proline	incomplete	0	3	0.0		K00147,K00286,K00931
+Proline	M00028	Proline biosynthesis, glutamate => ornithine => proline	incomplete	0	5	0.0		K00145,K00618,K00818,K00930,K01438
+Proline	custom_Pro_orn	Proline biosynthesis (from Ornithine)	incomplete	0	1	0.0		K00819
+Proline	custom_Pro_arg_adi	Proline biosynthesis (Arginine => Proline via ADI/OCD)	complete	3	3	100.0	K00611,K01478,K01750	
+Serine	M00020	Serine biosynthesis	incomplete	2	3	66.7	K00058,K01079	K00831
+Serine	custom_Ser	Serine biosynthesis from Glycine (SHMT)	complete	1	1	100.0	K00600	
+Threonine	M00018	Threonine biosynthesis	complete	5	5	100.0	K00003,K00133,K00872,K00928,K01733	
+Tryptophan	M00023	Tryptophan biosynthesis	complete	5	5	100.0	K00766,K01609,K01657,K01658,K01695,K01696,K01817	
+Tyrosine	M00025	Tyrosine biosynthesis, HPP pathway	incomplete	2	3	66.7	K04093,K04517	K00832
+Tyrosine	M00040	Tyrosine biosynthesis, arogenate pathway	incomplete	0	3	0.0		K00220,K00832,K01850
+Tyrosine	custom_M00025	Alternative tyrosine biosynthesis, HPP pathway	complete	3	3	100.0	K00812,K04093,K04517	
+Valine	M00019	Valine/Isoleucine biosynthesis	incomplete	1	4	25.0	K00826	K00053,K01652,K01687
